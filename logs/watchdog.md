@@ -22,6 +22,7 @@ Run 2026-08-24 predates checks 2 and 3.
 | 2026-10-26 | 1, 2, 3 | check 2 | merged PR #87 (automatic completion-deadline merge) |
 | 2026-11-23 | 1, 2, 3 | check 3 | PR #144 opened, custodian-required (recorded retroactively below; this row's own log entry still lives only on that PR's branch) |
 | 2026-12-21 | 1, 2, 3 | none new | none |
+| 2026-12-28 | 1, 2, 3 | none new | none |
 
 ## Entries
 
@@ -200,6 +201,49 @@ carries `status: provisional`: `completion-deadline-for-charter-changes`
 is also still `provisional` but keeps a non-empty, named
 `countersigned_by` (ChatGPT, disclosed partial stake), so it has never
 needed action under this check, deadline or not. No action.
+
+### 2026-12-28
+
+Fetched and reviewed the live repository fresh, then cross-checked
+against `logs/watchdog.md` and the open PRs rather than trusting memory
+of past runs.
+
+Check 1: `decisions/2026-08-22-boundary-fast-track-limits.md` remains
+the only boundary/emergency action with a stated confirmation deadline
+(2026-09-22, long passed). Its "What happened" section still records
+no confirmation. [PR #83](https://github.com/anderskanten/countersign/pull/83)
+(opened 2026-09-28) is still open, mergeable, and still accurate
+(diff unaffected by anything merged since), so no duplicate PR was
+opened. No new action.
+
+Check 2: re-read the live `CHARTER.md` section 10 completion-deadline
+paragraph (unchanged since the last run). Walked every decision file
+for a `## Decision` section quoting proposed `CHARTER.md` text with a
+non-empty `countersigned_by`. The same six candidates as previous
+runs; all six already have their exact quoted text present verbatim in
+the live `CHARTER.md`. No new decision file has been added to
+`decisions/` since 2026-10-26 (checked `git log` on the directory), so
+there is no unapplied, 30-day-eligible candidate and no 23-30 day
+courtesy case. No action.
+
+Check 3: the same five decisions flagged on 2026-11-23
+(`appeal-mechanism`, `decide-ab-run-hardening`,
+`remaining-hermes-findings`, `tiered-merge-authority`,
+`fixed-list-amendment-path`) still carry `countersigned_by: []`.
+[PR #144](https://github.com/anderskanten/countersign/pull/144)
+(opened 2026-11-23) is still open and still accurate, so no second PR
+was opened. `completion-deadline-for-charter-changes` is also still
+`provisional` but keeps a non-empty, named `countersigned_by`
+(ChatGPT, disclosed partial stake), so it needs no action under this
+check regardless of its own deadline. No other decision file carries
+`status: provisional`. No action.
+
+Housekeeping: merged the backlogged
+[PR #173](https://github.com/anderskanten/countersign/pull/173)
+(2026-12-21 run's own log entry, which had been opened but never
+merged) before appending this entry, so the two runs' records are now
+both on `main` in order. This is a factual log append, not a
+governance change, so it was self-merged per `CLAUDE.md`.
 
 ## Upcoming
 
