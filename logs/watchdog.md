@@ -20,6 +20,8 @@ Run 2026-08-24 predates checks 2 and 3.
 | 2026-09-28 | 1, 2, 3 | check 1 | PR #83 opened, custodian-required |
 | 2026-10-19 | 1, 2, 3 | none (check 2 courtesy window) | courtesy email sent |
 | 2026-10-26 | 1, 2, 3 | check 2 | merged PR #87 (automatic completion-deadline merge) |
+| 2026-11-23 | 1, 2, 3 | check 3 | PR #144 opened, custodian-required (recorded retroactively below; this row's own log entry still lives only on that PR's branch) |
+| 2026-12-21 | 1, 2, 3 | none new | none |
 
 ## Entries
 
@@ -146,9 +148,60 @@ still about four weeks out. The sixth,
 action under this check regardless of its own deadline. None overdue.
 No action.
 
+### 2026-11-23 (recorded retroactively)
+
+No weekly run was logged here between 2026-10-26 and today's
+(2026-12-21) run; the gap itself is just noted, not investigated
+further, since it is outside this routine's remit. A run did happen on
+2026-11-23: check 3 found that five decisions relabeled `provisional`
+on 2026-08-24 (`appeal-mechanism`, `decide-ab-run-hardening`,
+`remaining-hermes-findings`, `tiered-merge-authority`,
+`fixed-list-amendment-path`) had all passed their stated 2026-11-22
+confirmation deadline with `countersigned_by` still empty. Per
+`skills/decide`, this does not auto-revert; it opened
+[PR #144](https://github.com/anderskanten/countersign/pull/144),
+`watchdog/provisional-deadline-2026-11-22`, laying out both the
+ratify and the revert option for each of the five, labeled
+`custodian-required`, not merged. That PR's own commit also appends a
+dated note to each of the five decision files and (on that branch
+only) a fuller version of this log entry; this paragraph folds the
+fact of that run into the main-branch log without duplicating its
+per-file detail, since the branch itself is the fuller record until
+the custodian merges or closes it. Checks 1 and 2 are not described in
+that PR, so this entry cannot speak to what they found that day.
+
+### 2026-12-21
+
+Fetched and reviewed the live repository fresh (not relying on
+memory of past runs beyond what this file and open PRs already
+record).
+
+Check 1: `decisions/2026-08-22-boundary-fast-track-limits.md` is the
+only boundary/emergency action with a stated confirmation deadline
+(2026-09-22, long passed). Its "What happened" section still records
+no confirmation. [PR #83](https://github.com/anderskanten/countersign/pull/83)
+(opened 2026-09-28) is still open, unmerged, and still accurate, so no
+duplicate PR was opened. No new action.
+
+Check 2: re-read the live `CHARTER.md` section 10 completion-deadline
+paragraph (unchanged). Walked every decision file for a `## Decision`
+section quoting proposed `CHARTER.md` text with a non-empty
+`countersigned_by`. Six such files exist; all six already have their
+exact quoted text present verbatim in the live `CHARTER.md` (the
+`external-review-as-disinterested-countersign` one was the last to
+land, merged 2026-10-26 per the entry above). No unapplied,
+30-day-eligible candidate. No 23-30 day courtesy case either. No
+action.
+
+Check 3: the same five decisions flagged on 2026-11-23 still carry
+`countersigned_by: []`; nothing new to add beyond what PR #144 already
+proposes, so no second PR was opened for them. No other decision file
+carries `status: provisional`: `completion-deadline-for-charter-changes`
+is also still `provisional` but keeps a non-empty, named
+`countersigned_by` (ChatGPT, disclosed partial stake), so it has never
+needed action under this check, deadline or not. No action.
+
 ## Upcoming
 
-- **2026-11-22 / -23**: the six provisional decisions reach their
-  90-day deadline.
-- Whatever the custodian decides on PR #83 (merge or close) is the
-  next thing to fold back into this log.
+- Whatever the custodian decides on PR #83 and PR #144 (merge, adopt
+  one option, or close) is the next thing to fold back into this log.
