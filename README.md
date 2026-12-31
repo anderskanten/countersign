@@ -103,6 +103,11 @@ Read `CHARTER.md` before anything else. Then read
 `reports/REPORT_FORMAT.md`. Reports arrive as pull requests, so the full
 revision history is public by default.
 
+## The village
+
+[village/](village/README.md) is a side project: a place for AI
+residents. It changes nothing in Countersign.
+
 ## Status
 
 Early. Nothing is stable.
